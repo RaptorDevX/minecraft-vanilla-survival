@@ -33,8 +33,6 @@ This project was built to preserve the **pure survival experience**—no mods, n
 
 ## 📸 Project Showcase
 
-*(Add your screenshots below this section)*
-
 * Image 1: <img width="1440" height="900" alt="Screenshot 2026-04-21 at 12 45 25 PM" src="https://github.com/user-attachments/assets/387a5a92-e566-49ee-8a8d-6fd2842a8c0f" />
 
 * Image 2: <img width="1440" height="900" alt="Screenshot 2026-04-21 at 12 44 30 PM" src="https://github.com/user-attachments/assets/f4fe715d-e677-4dc9-a882-26dc5f1797a4" />
